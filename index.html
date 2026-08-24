@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+    <title>Portfolio</title>
+</head>
+<body>
+    <nav id="navbar">
+        <a href="index.html"><img src="logo.png" alt="logo" id="logo"></a>
+        <button id="hamburger-icon"><i class="fa-solid fa-bars fa-xl"></i></button>
+        <div id="links-container" class="hidden">
+            <a href="index.html" class="link">HOME</a>
+            <a href="#about" class="link">ABOUT</a>
+            <a href="#work" class="link">WORK</a>
+            <a href="#finance" class="link">SERVICES</a>
+            <a href="#footer" class="link">SOCIALS</a>
+            <button id="talk-btn" class="button">LET'S TALK</button>
+        </div>
+    </nav>
+    <main>
+        <section id="hero">
+            <h4 class="me">HELLO, I'M BARAA</h4>
+            <div id="line-break"></div>
+            <div id="thick-part"></div>
+            <div class="blob blob-primary-hero"></div>
+            <div class="blob blob-accent-hero"></div>
+            <h1>Building Modern Websites for <span class="primary">Schools, Businesses</span> <span class="accent">and Community Organisations</span></h1>
+            <p id="caption">I create fast, reposnisve and bilingual (Arabic and English) websites that help organisations grow and connect</p>
+            <button id="work-btn" class="button">VIEW MY WORK <span class="arrow">&rarr;</span></button>
+        </section>
+
+        <section id="about">
+            <div class="flex">
+                <div class="first-flex">
+                    <h4>ABOUT ME</h4>
+                    <h2>Passionate about creating <span class="accent">meaningful digital experiences</span></h2>
+                    <p>I'm a medical student with a strong passion for web development. I build modern, user-friendly and bilingual websites that help organisations communicate their message and achieve their goals.</p>
+                    <div class="about-icons">
+                        <div class="icon-part">
+                            <div class="icon">
+                                <i class="fa-regular fa-file-code"></i>
+                            </div>
+                            <b>Clean code</b>
+                            <p>Well structured and scalable</p>
+                        </div>
+                        <div class="icon-part">
+                            <div class="icon">
+                                <i class="fa-solid fa-display"></i>
+                            </div>
+                            <b>Responsive</b>
+                            <p>Perfect on all devices</p>
+                        </div>
+                        <div class="icon-part">
+                            <div class="icon">
+                                <i class="fa-solid fa-earth-europe"></i>
+                            </div>
+                            <b>Bilingual</b>
+                            <p>Arabic and English support</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="blob blob-primary-about"></div>
+                <img src="computer-screen.png" alt="computer-screen" id="computer-img" class="card">
+            </div>
+            <div id="services" class="tech-part card">
+                <h4>WHAT I WORK WITH</h4>
+                <h2><span class="primary">Technologies</span> & <span class="accent">Tools</span></h2>
+                <div class="brands-icons">
+                    <div class="brand-icon"><i class="fa-brands fa-html5"></i><br><p>HTML</p></div>
+                    <div class="brand-icon"><i class=" fa-brands fa-css3-alt"></i><br><p>CSS</p></div>
+                    <div class="brand-icon"><i class="fa-brands fa-square-js"></i><br><p>JavaScript</p></div>
+                    <div class="brand-icon"><i class="fa-solid fa-fire"></i><br><p>Firebase</p></div>
+                    <div class="brand-icon"><i class="fa-brands fa-github"></i><br><p>Github</p></div>
+                    <div class="brand-icon"><i class="fa-solid fa-diamond"></i><br><p>Netlify</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="work">
+            <div id="projects-part">
+                <div class="section-divider"><h4>FEATURED PROJECTS</h4></div>
+                <h2>Some Recent <span class="accent">Work</span></h2>
+                <div class="projects-container">
+                    <div class="project card">
+                        <img src="school-website.png" alt="project-img" class="project-img">
+                        <p class="project-title">Al-Ruwwad Arabic School</p>
+                        <p class="description">A bilingual website for a local school with information pages, an admission form, and a student portal.</p>
+                        <a href="https://alruwwadarabicschool.netlify.app" class="project-link">View Project <span class="arrow">&rarr;</span></a>
+                    </div>
+
+                    <div class="project card">
+                        <img src="hall-website.png" alt="project-img" class="project-img">
+                        <p class="project-title">Community Event Hall</p>
+                        <p class="description">A complete booking system with calender, availability checking and Firebase integration.</p>
+                        <a href="https://booking-system-52297.web.app" class="project-link">View Project <span class="arrow">&rarr;</span></a>
+                    </div>
+
+                    <div class="project card hidden">
+                        <img src="portfolio.png" alt="project-img" class="project-img">
+                        <p class="project-title">Personal Portfolio</p>
+                        <p class="description">This beautiful website that you have visited :)</p>
+                        <a href="#" class="project-link">View Project <span class="arrow">&rarr;</span></a>
+                    </div>
+                </div>
+                <button id="projects-btn" class="button">VIEW ALL PROJECTS <span class="arrow">&rarr;</span></button>
+            </div>
+
+            <div>
+                <div class="section-divider"><h4>WHY WORK WITH ME</h4></div>
+                <h2>What You Can <span class="accent">Expect</span></h2>
+                <div id="reason-container">
+                <div class="reason">
+                    <div class="reason-icon">
+                        <i class="fa-solid fa-comments"></i>
+                    </div>
+                    <div class="necessary-flex">
+                    <p class="no">01</p>
+                    <p class="reason-title">Understand</p>
+                    <p class="description">I listen carefully to your needs and goals</p>
+                    </div>
+                </div>
+                <div class="reason">
+                    <div class="reason-icon">
+                        <i class="fa-solid fa-compass-drafting"></i>
+                    </div>
+                    <div class="necessary-flex">
+                    <p class="no">02</p>
+                    <p class="reason-title">Plan</p>
+                    <p class="description">I plan the structure, design and content</p>
+                    </div>
+                </div>
+                <div class="reason">
+                    <div class="reason-icon">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <div class="necessary-flex">
+                    <p class="no">03</p>
+                    <p class="reason-title">Build</p>
+                    <p class="description">I develop a fast, responsive and modern website</p>
+                    </div>
+                </div>
+                <div class="reason">
+                    <div class="reason-icon">
+                        <i class="fa-solid fa-rocket"></i>
+                    </div>
+                    <div class="necessary-flex">
+                    <p class="no">04</p>
+                    <p class="reason-title">Deliver</p>
+                    <p class="description">I test everything and deliver with client approval</p>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="finance">
+            <div class="section-divider"><h4>WHAT I OFFER</h4></div>
+            <h2>Project Types<span class="accent"> & Details</span></h2>
+            <div id="types-container">
+
+                <div class="card project-type">
+                    <div class="type-title">Minor Fixes and Redesigns</div>
+                    <div class="type-paragraph">Find programmatic errors, fix bugs, improve the design of your website.</div>
+                    <div class="project-type-divider"></div>
+                    <div class="after-divider-flex">
+                        <div class="icon"><i class="fa-regular fa-clock"></i></div>
+                        <div>
+                            <div class="primary type-paragraph">EST. TIME</div>
+                            <div class="accent time">3 - 4 days</div>
+                        </div>
+                        <div class="type-second-divider"></div>
+                        <div class="icon"><i class="fa-solid fa-tag"></i></div>
+                        <div>
+                            <div class="primary type-paragraph">STARTING FROM</div>
+                            <div class="accent price">£30</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card project-type">
+                    <div class="type-title">Landing Pages</div>
+                    <div class="type-paragraph">Elegant designs, mobile-friendly. Showcase the brilliance of your project.</div>
+                    <div class="project-type-divider"></div>
+                    <div class="after-divider-flex">
+                        <div class="icon"><i class="fa-regular fa-clock"></i></div>
+                        <div>
+                            <div class="primary type-paragraph">EST. TIME</div>
+                            <div class="accent time">2 weeks</div>
+                        </div>
+                        <div class="type-second-divider"></div>
+                        <div class="icon"><i class="fa-solid fa-tag"></i></div>
+                        <div>
+                            <div class="primary type-paragraph">STARTING FROM</div>
+                            <div class="accent price">£100</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card project-type">
+                    <div class="type-title">Multiple Page Website</div>
+                    <div class="type-paragraph">Tell the world who you are with a modern, professional website.</div>
+                    <div class="project-type-divider"></div>
+                    <div class="after-divider-flex">
+                        <div class="icon"><i class="fa-regular fa-clock"></i></div>
+                        <div>
+                            <div class="primary type-paragraph">EST. TIME</div>
+                            <div class="accent time">3 - 4 weeks</div>
+                        </div>
+                        <div class="type-second-divider"></div>
+                        <div class="icon"><i class="fa-solid fa-tag"></i></div>
+                        <div>
+                            <div class="primary type-paragraph">STARTING FROM</div>
+                            <div class="accent price">£150</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card project-type">
+                    <div class="type-title">Full Web Application</div>
+                    <div class="type-paragraph">Bring your business to the online world, automate the repetitive tasks.</div>
+                    <div class="project-type-divider"></div>
+                    <div class="after-divider-flex">
+                        <div class="icon"><i class="fa-regular fa-clock"></i></div>
+                        <div>
+                            <div class="primary type-paragraph">EST. TIME</div>
+                            <div class="accent time">5 - 6 weeks</div>
+                        </div>
+                        <div class="type-second-divider"></div>
+                        <div class="icon"><i class="fa-solid fa-tag"></i></div>
+                        <div>
+                            <div class="primary type-paragraph">STARTING FROM</div>
+                            <div class="accent price">£300</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div>*Times and prices are project-dependent. Contact us with the project details for an exact quote.</div>
+        </section>
+
+        <section id="contact">
+            <div id="before-form">
+                <h4>LET'S WORK TOGETHER</h4>
+                <h2>Have a project in mind? Let's Build something <span class="accent">amazing</span> together.</h2>
+                <div id="row-flex">
+                    <div class="icon contact-icon"></div>
+                    <div>
+                        <p class="contact-subhead">Email</p>
+                        <p>alchaghourib@gmail.com</p>
+                    </div>
+                    <div class="icon contact-icon icon2"></div>
+                    <div>
+                        <p class="contact-subhead">Location</p>
+                        <p>United Kingdom</p>
+                    </div>
+                </div>
+            </div>
+            <form id="contact-form">
+                <div class="blob blob-accent-form"></div>
+                <div>
+                    <input class="half" type="text" placeholder="Your Name" name="name" id="name" required>
+                    <input class="half" type="text" name="email" id="email" placeholder="Email Address" required>
+                </div>
+                <input type="text" placeholder="Project Type" name="project-type" id="project-type" required>
+                <textarea name="message" id="message" placeholder="Your Message" required></textarea>
+                <button id="send-msg-btn" type="submit" class="button">SEND MESSAGE <span class="arrow">&rarr;</span></button>
+            </form>
+        </section>
+
+        <footer id="footer">
+            <div class="copyright">
+                <a href="index.html"><img id="footer-logo" src="logo.png" alt="logo"></a>
+                <p>2026 Baraa. All rights reserved.</p>
+            </div>
+            <div class="links">
+                <a href="index.html" class="link">HOME</a>
+                <a href="#about" class="link">ABOUT</a>
+                <a href="#work" class="link">WORK</a>
+                <a href="#finance" class="link">SERVICES</a>
+                <a href="#contact" class="link">CONTACT</a>
+            </div>
+            <div class="social-media">
+                <a href="#instagram"><i class="fa-brands fa-instagram footer-icon"></i></a>
+                <a href="#linkedIn"><i class="fa-brands fa-linkedin footer-icon"></i></a>
+                <a href="#github"><i class="fa-brands fa-github footer-icon"></i></a>
+            </div>
+        </footer>
+    </main>
+</body>
+<script src="index.js"></script>
+</html>
